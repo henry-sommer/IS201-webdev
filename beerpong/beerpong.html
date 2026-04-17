@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beer Pong</title>
+  <link rel="stylesheet" href="beerpong.css">
+</head>
+<body>
+
+  <h1>🍺 BEER PONG</h1>
+  <div id="scoreboard">
+    <div class="score-box">YOU <span id="pscore">0</span></div>
+    <div class="score-box">ROUND <span id="rnum">1</span></div>
+    <div class="score-box">CPU <span id="cscore">0</span></div>
+  </div>
+  <canvas id="c" width="460" height="500"></canvas>
+  <div id="info">Click on the TOP half of the table to aim and throw!</div>
+  <div id="status"></div>
+  <button id="restartBtn" style="display:none">Next Round</button>
+
+  <script src="beerpong.js"></script>
+</body>
+</html>
